@@ -1,10 +1,10 @@
 # PIPLNCH Privacy Policy
 
-Last updated: 18 November 2026
+Last updated: 10 December 2026
 
 PIPLNCH ("the app") is an Android home-screen launcher. This page explains what the app does with information on your phone.
 
-**In short: the app has no account, no ads and no analytics. The things it reads from your phone stay on your phone. It does not sell or share your personal information.**
+**In short: the app has no account and no analytics. The things it reads from your phone stay on your phone. The only ads are optional ones you choose to watch to open Pro for 24 hours. The app does not sell your personal information.**
 
 ## What the app uses, and why
 
@@ -40,12 +40,17 @@ Some features need the internet. These services receive only what is needed for 
 
 These services have their own privacy policies. The app does not send them your name, contacts, messages or files.
 
+## Ads and purchases
+
+- **PIPLNCH Pro** is a one-time purchase made through Google Play. Google handles the payment; the app never sees your card or payment details, only whether your Google account owns Pro.
+- **Rewarded ads:** on a locked screen you can choose to watch an ad to open Pro for 24 hours. Ads are provided by Google AdMob. Only when you open a locked screen does the app contact AdMob, which may use your device's advertising ID and other device information to choose and measure ads, under [Google's privacy policy](https://policies.google.com/privacy). In some regions you are first asked for consent. You can reset or delete your advertising ID in Android Settings > Privacy > Ads. There are no ads on the home screen, and none unless you choose to watch one.
+
 ## What the app does not do
 
 - It does not create accounts or ask for your name or email.
-- It does not show ads or use advertising IDs.
-- It does not include analytics or tracking tools.
-- It does not sell or share personal information.
+- It does not show ads you did not choose to watch.
+- It does not include analytics or tracking tools of its own.
+- It does not sell personal information.
 - It does not record audio or use the camera.
 
 ## Children
